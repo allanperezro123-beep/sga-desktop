@@ -1,0 +1,28 @@
+# --- Build / .NET (por si en el futuro se agrega algo) ---
+bin/
+obj/
+.vs/
+*.user
+
+# --- Motores y binarios propietarios: NUNCA versionar ---
+Engines/
+SGA-Distribucion/
+SGA-Ejecutable/
+SGA-MSIX-Deploy/
+artifacts/
+*.dll
+*.pdb
+*.exe
+*.msi
+*.msix
+*.onnx
+*.zip
+
+# --- IP / documentación interna: NUNCA versionar ---
+docs/internal/
+openspec/
+*.patent.md
+
+# --- Sistema ---
+Thumbs.db
+.DS_Store
